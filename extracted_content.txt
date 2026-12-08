@@ -16,17 +16,31 @@ Card Summary:
 - Signature: Digital Footprint Dairy!
 
 ================================================================================
-PAGE 1: Welcome (Scene ID: pick)
+PAGE 1: Welcome — Project Introduction (Scene ID: start)
 ================================================================================
 Header Label: Welcome
+TTS Narration (assets/audio/intro.mp3):
+Create an Online Activity Journal to track your internet usage, reflect on habits, set time-management goals.
+Eyebrow: L2DC02 · Online Activity Journal
+Title: Digital Footprint Dairy!
 Project Goal:
-Digital Footprint: Your Online Journey & It’s Traces — Create an Online Activity Journal to track your internet usage, reflect on habits, set time-management goals, and upload to Ulipsu.
+Digital Footprint: Your Online Journey & It’s Traces — Create an Online Activity Journal to track your internet usage, reflect on habits, and set time-management goals.
 
-Meta:
-About 10 minutes. You will make your Online Activity Journal.
+Key Facts:
+- About 10 minutes — build your weekly Online Activity Journal
+- Set up columns for Date, Time, Activity, and Duration (minutes)
+- Review your weekly totals, reflect on habits, and set a goal
 
+Action: Press Start to continue to template selection.
+
+================================================================================
+PAGE 2: Step 1 of 6 — Choose Your Journal (Scene ID: pick)
+================================================================================
+Header Label: Step 1 of 6: Choose Your Journal
+TTS Narration (assets/audio/Q1.mp3):
+Choose your weekly journal template to begin.
 Instruction:
-Review the project brief and choose your weekly journal template to begin.
+Choose your weekly journal template to begin.
 
 Journal Template Choices:
 1. School & Evening Mix Journal
@@ -42,8 +56,10 @@ Journal Template Choices:
    - Sections: 1. Setup | 2. Activity Log | 3. Review & Goal
 
 ================================================================================
-PAGE 2: Step 1 of 5 — Step 1: Set Up Journal (Scene ID: r1 | Type: Sort)
+PAGE 3: Task 1 of 4 — Step 1: Set Up Journal (Scene ID: r1 | Type: Sort)
 ================================================================================
+TTS Narration (assets/audio/Q2.mp3):
+Set up your Online Activity Journal page layout and daily tracking habits.
 Instruction:
 Step 1: Set up your Online Activity Journal page layout and daily tracking habits.
 
@@ -64,8 +80,10 @@ Completion Message:
 Your Online Activity Journal layout and tracking habits are set up!
 
 ================================================================================
-PAGE 3: Step 2 of 5 — Step 2: Log Daily Activities (Scene ID: r2 | Type: Table Fill)
+PAGE 4: Task 2 of 4 — Step 2: Log Daily Activities (Scene ID: r2 | Type: Table Fill)
 ================================================================================
+TTS Narration (assets/audio/Q3.mp3):
+Build your Online Activity Journal table with Date, Time, Activity, and Duration (minutes).
 Instruction:
 Step 2: Build your Online Activity Journal table with Date, Time, Activity, and Duration (minutes).
 
@@ -88,8 +106,10 @@ Completion Message:
 Your journal table with Date, Time, Activity, and Duration (minutes) is complete!
 
 ================================================================================
-PAGE 4: Step 3 of 5 — Step 3: Track & Review Week (Scene ID: r3 | Type: Simulation)
+PAGE 5: Task 3 of 4 — Step 3: Track & Review Week (Scene ID: r3 | Type: Simulation)
 ================================================================================
+TTS Narration (assets/audio/Q4.mp3):
+Track your daily sessions across the week and review your online habits.
 Instruction:
 Step 3: Track your daily sessions across the week and review your online habits.
 
@@ -141,8 +161,10 @@ Completion Message:
 You completed your weekly journal tracking and habit review!
 
 ================================================================================
-PAGE 5: Step 4 of 5 — Step 4: Reflection & Goal (Scene ID: r4 | Type: Compose)
+PAGE 6: Task 4 of 4 — Step 4: Reflection & Goal (Scene ID: r4 | Type: Compose)
 ================================================================================
+TTS Narration (assets/audio/Q5.mp3):
+Compose your weekly Review, Reflection, and Time-Management Goal.
 Instruction:
 Step 4: Compose your weekly Review, Reflection, and Time-Management Goal.
 
@@ -171,8 +193,10 @@ Completion Message:
 Your Review, Reflection, and Goal are ready for your journal!
 
 ================================================================================
-PAGE 6: Step 5 of 5 — Make it yours (Scene ID: personalise)
+PAGE 7: Step 6 of 6 — Make it yours (Scene ID: personalise)
 ================================================================================
+TTS Narration (assets/audio/Q6.mp3):
+Edit your Digital Footprint Dairy! reflection & goal summary and pick certificate colours.
 Instruction:
 Edit your Digital Footprint Dairy! reflection & goal summary and pick certificate colours.
 
@@ -188,8 +212,10 @@ Certificate Colours:
 - Warm Sand
 
 ================================================================================
-PAGE 7: Review and submit (Scene ID: review)
+PAGE 8: Review and submit (Scene ID: review)
 ================================================================================
+TTS Narration (assets/audio/Q7.mp3):
+Review your completed Online Activity Journal and submit it to Ulipsu.
 Instruction:
 Review your completed Online Activity Journal and submit it to Ulipsu.
 
@@ -206,7 +232,7 @@ Confirmation Prompt (on Submit):
 Submit your project? You can’t change answers after this.
 
 ================================================================================
-PAGE 8: Certificate (Scene ID: submitted — 3 Sub-Pages)
+PAGE 9: Certificate (Scene ID: submitted — 3 Sub-Pages)
 ================================================================================
 --- Sub-Page 1 of 3 ---
 Certificate of Achievement

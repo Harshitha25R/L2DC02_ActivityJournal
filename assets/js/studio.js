@@ -283,13 +283,53 @@ X.project = function (spec) {
   var N = window.NARRATION, I = window.INSTR, C = window.CONTENT, scenes = [];
   function T(id, extra) { return Object.assign({ id: id, t: N[id] }, extra || {}); }
   function V(Sx) { return spec.variants.filter(function (v) { return v.id === Sx.x.variant; })[0] || spec.variants[0]; }
-  // first screen: the ASK's Start and Choose in one
-  scenes.push({ id: 'pick', name: 'Welcome', cue: function () { return { tap: '.pick' }; }, render: function (el) {
-    var x = K.S().x, lock = K.started();
-    el.innerHTML = '<div class="sthead"><p class="goal">' + esc(spec.goal) + '</p><p class="meta"><b>About 10 minutes.</b> You will make ' + esc(spec.makes) + '.</p></div><h2 class="ask">' + esc(I.pick[0]) + '</h2><div class="cards3 missions">' + spec.variants.map(function (v) { return '<button class="card pick" data-k="' + v.id + '"' + (lock ? ' disabled' : '') + '><b>' + esc(v.name) + '</b><span>' + esc(v.problem) + '</span><div class="learn">' + v.learn.map(function (t) { return '<i>' + esc(t) + '</i>'; }).join('') + '</div><i class="tick">' + TICK + ' Chosen</i></button>'; }).join('') + '</div>';
-    function paint() { $$('.pick', el).forEach(function (b) { b.classList.toggle('sel', b.dataset.k === x.variant); }); K.setFoot({ main: 'Start', en: !!x.variant, st: '', go: function () { K.next(); } }); }
-    el.addEventListener('click', function (e) { var b = e.target.closest('.pick'); if (!b || b.disabled) return; x.variant = b.dataset.k; K.save(); K.SFX.tap(); paint(); });
-    paint(); } });
+  // first screen: project introduction
+  scenes.push({ id: 'start', name: 'Welcome',
+    help: { goal: 'Read the project introduction and see what you will build.', how: 'Press Start to choose your weekly journal template.', score: 'This introduction page is not scored.' },
+    cue: function () { return { tap: '#b-main' }; },
+    render: function (el) {
+      var facts = spec.facts && spec.facts.length ? spec.facts : [
+        'About 10 minutes — you will make ' + spec.makes + '.',
+        'Complete ' + (spec.slots ? spec.slots.length : spec.tasks.length) + ' guided steps to build your project.'
+      ];
+      var art = spec.introArt ? (typeof spec.introArt === 'function' ? spec.introArt() : spec.introArt) : '';
+      el.innerHTML = '<div class="start">'
+        + '<div class="paper">'
+        + '<div class="eyebrow">' + esc(spec.eyebrow || (C.id + ' · Project Introduction')) + '</div>'
+        + '<h1>' + esc(spec.title) + '</h1>'
+        + '<p class="goal">' + esc(spec.goal) + '</p>'
+        + '<ul class="facts">' + facts.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul>'
+        + '<p class="fine">' + esc(C.disclaimer) + '</p>'
+        + '</div>'
+        + (art ? '<div class="hero"><div class="heroart">' + art + '</div></div>' : '')
+        + '</div>';
+      K.setFoot({ main: 'Start', en: true, st: 'Read the introduction, then press Start to continue.', go: function () { K.next(); } });
+    } });
+
+  // second screen: choose a weekly journal template / variant
+  scenes.push({ id: 'pick', step: 1, name: spec.pickTitle || 'Choose Your Journal',
+    help: { goal: 'Choose a weekly journal template to focus on.', how: 'Tap one of the template cards, then press Next.', score: 'Choosing a template starts your project and is not scored.' },
+    cue: function () { return K.S().x.variant ? { tap: '#b-main' } : { tap: '.pick' }; },
+    render: function (el) {
+      var x = K.S().x, lock = K.started();
+      el.innerHTML = '<div class="pick-wrap">'
+        + '<div class="sthead"><h2 class="ask">' + esc(I.pick[0]) + '</h2><p class="meta">Select one template to customize your ' + esc(spec.makes) + '.</p></div>'
+        + '<div class="cards3 missions">' + spec.variants.map(function (v) {
+          return '<button class="card pick" data-k="' + v.id + '"' + (lock ? ' disabled' : '') + '>'
+            + (v.html ? '<div class="cimg">' + v.html + '</div>' : '')
+            + '<b>' + esc(v.name) + '</b><span>' + esc(v.problem) + '</span>'
+            + '<div class="learn">' + v.learn.map(function (t) { return '<i>' + esc(t) + '</i>'; }).join('') + '</div>'
+            + '<i class="tick">' + TICK + ' Chosen</i></button>';
+        }).join('') + '</div>'
+        + (lock ? '<p class="note">Locked: you have started the tasks.</p>' : '')
+        + '</div>';
+      function paint() {
+        $$('.pick', el).forEach(function (b) { b.classList.toggle('sel', b.dataset.k === x.variant); });
+        K.setFoot({ main: 'Next', en: !!x.variant, st: x.variant ? '' : 'Pick one to continue.', go: function () { K.next(); } });
+      }
+      el.addEventListener('click', function (e) { var b = e.target.closest('.pick'); if (!b || b.disabled) return; x.variant = b.dataset.k; K.save(); K.SFX.tap(); paint(); });
+      paint();
+    } });
   var slots = spec.slots || spec.tasks.map(function (t) { return { w: 0, alts: [t] }; }), ALLI = C.items.slice(), allAlts = [];
   slots.forEach(function (sl, i) { sl.alts.forEach(function (t) { allAlts.push(t); var sc = X.task(Object.assign({}, t, { instr: I[t.id], variants: spec.variants })); sc.slotIdx = i; sc.mis = { n: 1, name: spec.short, task: i + 1, tasks: slots.length, solve: false }; scenes.push(sc); }); });
   window.STUDIO_SLOTS = slots.map(function (sl) { return sl.alts.map(function (t) { return t.id; }); });

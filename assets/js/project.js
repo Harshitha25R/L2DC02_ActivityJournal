@@ -1,6 +1,7 @@
 /* L2DC02 Digital Footprint Dairy! (Online Activity Journal)
    Aligned with L2DC02_Project sample.pptx:
-   - Screen 1: Project Introduction (ILM Title, Project Title, Project Description, Materials Required, & Journal Template choice)
+   - Screen 1: Project Introduction (ILM Title, Project Title, Project Description, Key Steps, & Journal Preview)
+   - Screen 2: Journal Template Choice (School & Evening Mix, Study Games & Videos, Full-Week Digital Habits)
    - Completed in 4 simple hands-on project-building steps (no math keypad quizzes, no character, no VOs)
    - Learners actively build their Online Activity Journal, log Date/Time/Activity/Duration (minutes),
      review habits, and compose their Review, Reflection, and Goal. */
@@ -8,12 +9,50 @@
 'use strict';
 var K = window.DP, Kit = window.Kit, X = window.Studio, esc = K.esc;
 
+function introSvg() {
+  return '<svg viewBox="0 0 640 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Online Activity Journal preview">'
+    + '<rect x="16" y="16" width="608" height="488" rx="34" fill="#FFFFFF" stroke="#2F6FA3" stroke-width="6"/>'
+    + '<rect x="16" y="16" width="608" height="92" rx="34" fill="#2F6FA3"/>'
+    + '<rect x="16" y="72" width="608" height="36" fill="#2F6FA3"/>'
+    + '<text x="48" y="72" font-family="Poppins,Segoe UI,sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">Online Activity Journal</text>'
+    + '<rect x="448" y="40" width="144" height="42" rx="21" fill="#F26B5B"/>'
+    + '<text x="520" y="68" text-anchor="middle" font-family="Poppins,Segoe UI,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">L2DC02</text>'
+    + '<rect x="44" y="128" width="260" height="46" rx="12" fill="#EEF3F8" stroke="#C9DBEC" stroke-width="3"/>'
+    + '<text x="62" y="158" font-family="Poppins,Segoe UI,sans-serif" font-size="20" font-weight="600" fill="#14263B">Grade: 6</text>'
+    + '<rect x="320" y="128" width="276" height="46" rx="12" fill="#EEF3F8" stroke="#C9DBEC" stroke-width="3"/>'
+    + '<text x="338" y="158" font-family="Poppins,Segoe UI,sans-serif" font-size="20" font-weight="600" fill="#14263B">Week: Start Date</text>'
+    + '<rect x="44" y="192" width="552" height="44" rx="10" fill="#DCE9F5"/>'
+    + '<text x="64" y="221" font-family="Poppins,Segoe UI,sans-serif" font-size="19" font-weight="700" fill="#14263B">Date</text>'
+    + '<text x="166" y="221" font-family="Poppins,Segoe UI,sans-serif" font-size="19" font-weight="700" fill="#14263B">Time</text>'
+    + '<text x="292" y="221" font-family="Poppins,Segoe UI,sans-serif" font-size="19" font-weight="700" fill="#14263B">Activity</text>'
+    + '<text x="488" y="221" font-family="Poppins,Segoe UI,sans-serif" font-size="19" font-weight="700" fill="#14263B">Duration</text>'
+    + '<rect x="44" y="246" width="552" height="48" rx="10" fill="#FFFFFF" stroke="#C9DBEC" stroke-width="3"/>'
+    + '<text x="64" y="277" font-family="Poppins,Segoe UI,sans-serif" font-size="18" fill="#41607F">Day 1</text>'
+    + '<text x="166" y="277" font-family="Poppins,Segoe UI,sans-serif" font-size="18" fill="#14263B">8:00 AM</text>'
+    + '<text x="292" y="277" font-family="Poppins,Segoe UI,sans-serif" font-size="18" fill="#14263B">Online Class</text>'
+    + '<text x="498" y="277" font-family="Poppins,Segoe UI,sans-serif" font-size="18" font-weight="700" fill="#0B7A4B">60 min</text>'
+    + '<rect x="44" y="304" width="552" height="48" rx="10" fill="#FFFFFF" stroke="#C9DBEC" stroke-width="3"/>'
+    + '<text x="64" y="335" font-family="Poppins,Segoe UI,sans-serif" font-size="18" fill="#41607F">Day 1</text>'
+    + '<text x="166" y="335" font-family="Poppins,Segoe UI,sans-serif" font-size="18" fill="#14263B">3:00 PM</text>'
+    + '<text x="292" y="335" font-family="Poppins,Segoe UI,sans-serif" font-size="18" fill="#14263B">Video Games</text>'
+    + '<text x="498" y="335" font-family="Poppins,Segoe UI,sans-serif" font-size="18" font-weight="700" fill="#2F6FA3">45 min</text>'
+    + '<rect x="44" y="362" width="552" height="48" rx="10" fill="#FFFFFF" stroke="#C9DBEC" stroke-width="3"/>'
+    + '<text x="64" y="393" font-family="Poppins,Segoe UI,sans-serif" font-size="18" fill="#41607F">Day 2</text>'
+    + '<text x="166" y="393" font-family="Poppins,Segoe UI,sans-serif" font-size="18" fill="#14263B">11:00 AM</text>'
+    + '<text x="292" y="393" font-family="Poppins,Segoe UI,sans-serif" font-size="18" fill="#14263B">Homework</text>'
+    + '<text x="498" y="393" font-family="Poppins,Segoe UI,sans-serif" font-size="18" font-weight="700" fill="#0B7A4B">45 min</text>'
+    + '<rect x="44" y="426" width="552" height="54" rx="14" fill="#DDF7EA" stroke="#0B7A4B" stroke-width="3"/>'
+    + '<text x="68" y="460" font-family="Poppins,Segoe UI,sans-serif" font-size="20" font-weight="700" fill="#073B27">Review, Reflect &amp; Set Your Weekly Goal</text>'
+    + '</svg>';
+}
+
 var VARS = [
   {
     id: 'study',
     name: 'School & Evening Mix Journal',
     problem: 'Track online classes, research, homework, and evening videos across the week.',
     learn: ['1. Setup', '2. Activity Log', '3. Review & Goal'],
+    html: '<svg viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="140" rx="18" fill="#E8F4FD"/><rect x="28" y="24" width="120" height="92" rx="14" fill="#FFFFFF" stroke="#2F6FA3" stroke-width="4"/><rect x="44" y="42" width="88" height="14" rx="7" fill="#2F6FA3"/><rect x="44" y="66" width="66" height="10" rx="5" fill="#9DB6D1"/><rect x="44" y="86" width="76" height="10" rx="5" fill="#9DB6D1"/><circle cx="228" cy="70" r="42" fill="#2F6FA3"/><path d="M236 42a28 28 0 1 0 22 45 22 22 0 1 1-22-45Z" fill="#FFC93C"/></svg>',
     role: 'Digital Footprint Dairy! Creator',
     grade: 'Grade 6',
     reduceGoal: 60
@@ -23,6 +62,7 @@ var VARS = [
     name: 'Study, Games & Videos Journal',
     problem: 'Track daily classes alongside video games, YouTube, Netflix, and e-book reading.',
     learn: ['1. Setup', '2. Activity Log', '3. Review & Goal'],
+    html: '<svg viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="140" rx="18" fill="#FFF2CC"/><rect x="28" y="26" width="112" height="88" rx="14" fill="#FFFFFF" stroke="#D96A1C" stroke-width="4"/><polygon points="72,48 72,92 108,70" fill="#F26B5B"/><rect x="166" y="34" width="126" height="72" rx="28" fill="#FFFFFF" stroke="#24405F" stroke-width="4"/><path d="M196 58v24M184 70h24" stroke="#2F6FA3" stroke-width="6" stroke-linecap="round"/><circle cx="250" cy="64" r="7" fill="#F26B5B"/><circle cx="266" cy="76" r="7" fill="#0B7A4B"/></svg>',
     role: 'Digital Footprint Dairy! Creator',
     grade: 'Grade 6',
     reduceGoal: 60
@@ -32,6 +72,7 @@ var VARS = [
     name: 'Full-Week Digital Habits Journal',
     problem: 'Track weekday study sessions, online chats with friends, and weekend screen time.',
     learn: ['1. Setup', '2. Activity Log', '3. Review & Goal'],
+    html: '<svg viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="140" rx="18" fill="#DDF7EA"/><rect x="30" y="22" width="144" height="96" rx="14" fill="#FFFFFF" stroke="#0B7A4B" stroke-width="4"/><rect x="30" y="22" width="144" height="28" rx="14" fill="#0B7A4B"/><rect x="48" y="64" width="24" height="18" rx="4" fill="#BFE3F7"/><rect x="82" y="64" width="24" height="18" rx="4" fill="#BFE3F7"/><rect x="116" y="64" width="24" height="18" rx="4" fill="#F26B5B"/><rect x="48" y="90" width="24" height="18" rx="4" fill="#BFE3F7"/><rect x="82" y="90" width="24" height="18" rx="4" fill="#0B7A4B"/><rect x="116" y="90" width="24" height="18" rx="4" fill="#BFE3F7"/><circle cx="242" cy="70" r="40" fill="#FFFFFF" stroke="#0B7A4B" stroke-width="5"/><path d="M242 46v24l18 12" fill="none" stroke="#F26B5B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     role: 'Digital Footprint Dairy! Creator',
     grade: 'Grade 6',
     reduceGoal: 60
@@ -161,8 +202,16 @@ function r4(D) {
 X.project({
   title: 'Digital Footprint Dairy!',
   short: 'ActivityJournal',
-  goal: 'Digital Footprint: Your Online Journey & It’s Traces — Create an Online Activity Journal to track your internet usage, reflect on habits, set time-management goals, and upload to Ulipsu.',
+  eyebrow: 'L2DC02 · Online Activity Journal',
+  pickTitle: 'Choose Your Journal',
+  goal: 'Digital Footprint: Your Online Journey & It’s Traces — Create an Online Activity Journal to track your internet usage, reflect on habits, and set time-management goals.',
   makes: 'your Online Activity Journal',
+  facts: [
+    'About 10 minutes — build your weekly Online Activity Journal',
+    'Set up columns for Date, Time, Activity, and Duration (minutes)',
+    'Review your weekly totals, reflect on habits, and set a goal'
+  ],
+  introArt: introSvg,
   guideName: '',
   reportLabel: 'Digital Footprint Dairy! — Review & Reflection',
   artTitle: 'Digital Footprint Dairy! — Completed Journal',

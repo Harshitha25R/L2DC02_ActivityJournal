@@ -81,6 +81,9 @@ function coachLines(sc) {
   return L;
 }
 function coachRun(force, after) {
+  if (S.voice && window.Coach && window.Coach.playScene) {
+    window.Coach.playScene(cur().id);
+  }
   if (after) after();
 }
 function idleArm(ms) { // a child who pauses sees the hand by itself (no voice)
@@ -185,8 +188,8 @@ function run(cfg) {
   CFG = cfg; C = cfg.C; KEY = 'ulipsu_' + C.id.toLowerCase() + '_' + C.version.replace(/\./g, '_'); checkWeights();
   ALL = cfg.scenes.concat([reviewScene(), submittedScene()]); S = fresh(); rebuild();
   $('.ttl-text').textContent = C.title; document.title = C.title;
-  $('#b-back').addEventListener('click', function () { if (T.back) T.back(); });
-  $('#b-main').addEventListener('click', function () { if (T.main && !$('#b-main').disabled) T.main(); });
+  $('#b-back').addEventListener('click', function () { if (window.Coach && window.Coach.locked && window.Coach.locked()) return; if (T.back) T.back(); });
+  $('#b-main').addEventListener('click', function () { if (window.Coach && window.Coach.locked && window.Coach.locked()) return; if (T.main && !$('#b-main').disabled) T.main(); });
   function helpFor(sc) { var its = (sc.items || []).map(def).filter(Boolean), t = its[0] && its[0].type, m = sc.mis, hp = sc.help || {};
     return { goal: hp.goal || (m ? (m.solve ? 'See the answer your work built for ' + m.name + '.' : 'Finish this task to help you decide ' + m.name + '.') : sc.name),
       how: hp.how || (t === 'numeric' ? 'Tap the number keys, then press Check. Keyboard: Tab to a key, press Enter.' : t === 'chart' ? 'Drag each dot up or down, or tap a column. Keyboard: Tab to a dot, then use the Up and Down arrows.' : t === 'match' ? 'Drag a card onto its place, or tap the card and then the place. Keyboard: Enter picks, Tab moves, Enter drops.' : 'Tap a choice, then press the main button.'),
