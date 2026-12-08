@@ -1,0 +1,206 @@
+L2DC02 — Digital Footprint Dairy! (Online Activity Journal)
+Instructions & Questions
+================================================================================
+
+--------------------------------------------------------------------------------
+PAGE 1: Welcome — Project Introduction (Scene ID: start)
+--------------------------------------------------------------------------------
+TTS Narration (assets/audio/intro.mp3):
+Create an Online Activity Journal to track your internet usage, reflect on habits, set time-management goals.
+
+Instruction:
+Review the project introduction and press Start to begin.
+
+Eyebrow:
+L2DC02 · Online Activity Journal
+
+Title:
+Digital Footprint Dairy!
+
+Project Description / Goal:
+Digital Footprint: Your Online Journey & It’s Traces — Create an Online Activity Journal to track your internet usage, reflect on habits, and set time-management goals.
+
+Key Points:
+- About 10 minutes — build your weekly Online Activity Journal
+- Set up columns for Date, Time, Activity, and Duration (minutes)
+- Review your weekly totals, reflect on habits, and set a goal
+
+--------------------------------------------------------------------------------
+PAGE 2: Step 1 of 6 — Choose Your Journal (Scene ID: pick)
+--------------------------------------------------------------------------------
+TTS Narration (assets/audio/Q1.mp3):
+Choose your weekly journal template to begin.
+
+Instruction:
+Choose your weekly journal template to begin.
+Select one template to customize your Online Activity Journal.
+
+Choices:
+1. School & Evening Mix Journal
+   - Track online classes, research, homework, and evening videos across the week.
+   - Sections: 1. Setup | 2. Activity Log | 3. Review & Goal
+
+2. Study, Games & Videos Journal
+   - Track daily classes alongside video games, YouTube, Netflix, and e-book reading.
+   - Sections: 1. Setup | 2. Activity Log | 3. Review & Goal
+
+3. Full-Week Digital Habits Journal
+   - Track weekday study sessions, online chats with friends, and weekend screen time.
+   - Sections: 1. Setup | 2. Activity Log | 3. Review & Goal
+
+--------------------------------------------------------------------------------
+PAGE 3: Task 1 of 4 — Step 1: Set Up Journal (Scene ID: r1 | Type: Sort)
+--------------------------------------------------------------------------------
+TTS Narration (assets/audio/Q2.mp3):
+Set up your Online Activity Journal page layout and daily tracking habits.
+
+Instruction:
+Step 1: Set up your Online Activity Journal page layout and daily tracking habits.
+
+Question / Task:
+Sort each item into the matching category: [Journal Setup] or [Daily Habit].
+
+Items & Correct Answers:
+1. Header: Label the top of your journal with Grade and Start Date of the Week
+   -> Answer: Journal Setup
+2. Columns: Create columns for Date, Time, Activity, and Duration (minutes)
+   -> Answer: Journal Setup
+3. Log Both Types: Record both school-related and recreational online sessions
+   -> Answer: Daily Habit
+4. Be Honest & Consistent: Log every session across the week before uploading to Ulipsu
+   -> Answer: Daily Habit
+
+Hint:
+Page headers and columns organize your table; honest daily logging keeps your journal complete.
+
+--------------------------------------------------------------------------------
+PAGE 4: Task 2 of 4 — Step 2: Log Daily Activities (Scene ID: r2 | Type: Table Fill)
+--------------------------------------------------------------------------------
+TTS Narration (assets/audio/Q3.mp3):
+Build your Online Activity Journal table with Date, Time, Activity, and Duration (minutes).
+
+Instruction:
+Step 2: Build your Online Activity Journal table with Date, Time, Activity, and Duration (minutes).
+
+Question / Task:
+Tap each blank journal cell (?) and choose the matching value from the choices below.
+
+Table (Columns: Date | Time | Activity | Duration (minutes)):
+Row 1 (Day 1): Day 1 Date | [?] -> 8:00 AM | Online Class (Math) | [?] -> 60
+Row 2 (Day 1): Day 1 Date | 3:00 PM | [?] -> Playing Video Games | 45
+Row 3 (Day 2): Day 2 Date | [?] -> 11:00 AM | Homework | 45
+Row 4 (Day 3): Day 3 Date | 4:00 PM | [?] -> Reading E-Books | [?] -> 40
+
+Choice Chips:
+8:00 AM, 11:00 AM, Playing Video Games, Watching YouTube Videos, Reading E-Books, 60, 45, 40
+
+Hint:
+Tap each blank journal cell, then choose the matching Time, Activity, or Duration (minutes).
+
+--------------------------------------------------------------------------------
+PAGE 5: Task 3 of 4 — Step 3: Track & Review Week (Scene ID: r3 | Type: Simulation)
+--------------------------------------------------------------------------------
+TTS Narration (assets/audio/Q4.mp3):
+Track your daily sessions across the week and review your online habits.
+
+Instruction:
+Step 3: Track your daily sessions across the week and review your online habits.
+
+Goals (Meters — Journal Progress):
+- Journal Completeness (Start: 40 | Goal: 70 to 100)
+- Healthy Time Balance (Start: 45 | Goal: 70 to 100)
+
+Round 1 of 3 — Day 1: Logging School & Recreation
+Question / Prompt:
+You finish Online Class (Math) (60 mins) and Research for Project (30 mins), then play video games.
+Options:
+- Record Date, Time, Activity, and Duration (45 mins) for your game in the journal (+20 Completeness, +15 Balance)
+- Only write down schoolwork and leave out video games and YouTube (-10 Completeness, -10 Balance)
+- Take a short screen break after logging your 40-minute YouTube session (+15 Completeness, +20 Balance)
+
+Round 2 of 3 — Day 2: Recording Honest Durations
+Question / Prompt:
+You chat online with friends and read e-books in the evening.
+Options:
+- Log Online Chat with Friends (30 mins) and Reading E-Books (50 mins) accurately (+20 Completeness, +15 Balance)
+- Skip Day 2 entries because you were busy (-15 Completeness, -10 Balance)
+- Estimate the minutes honestly and check your start and end times (+15 Completeness, +10 Balance)
+
+Round 3 of 3 — End of the Week: Preparing Ulipsu Checklist
+Question / Prompt:
+You have logged your sessions across the week and are ready to wrap up your project.
+Options:
+- Review your Online Class, Homework, and Recreational totals and set a goal (+20 Completeness, +20 Balance)
+- Close your notebook without reviewing any entries (-10 Completeness, -15 Balance)
+- Prepare a clear photo of your completed journal checklist to upload to Ulipsu (+15 Completeness, +15 Balance)
+
+Hint:
+Build a complete, honest journal log across the week and review your habits.
+
+--------------------------------------------------------------------------------
+PAGE 6: Task 4 of 4 — Step 4: Reflection & Goal (Scene ID: r4 | Type: Compose)
+--------------------------------------------------------------------------------
+TTS Narration (assets/audio/Q5.mp3):
+Compose your weekly Review, Reflection, and Time-Management Goal.
+
+Instruction:
+Step 4: Compose your weekly Review, Reflection, and Time-Management Goal.
+
+Goals (Meters):
+- Journal Reflection (Min: -3, Max: 3, Start: 0, Goal: 3 to 3)
+- Action Goal (Min: 0, Max: 3, Start: 0, Goal: 2 to 3)
+
+Question / Task:
+Select one tile in each section to build your Review and Reflection card:
+
+1. Weekly Time Review
+   - Total Online Class Time: 180 mins | Total Homework Time: 45 mins | Total Recreational Time: 148 mins. [Correct: +1 Reflection, +1 Action Goal]
+   - I did not check my journal totals for the week. [-1 Reflection]
+
+2. My Reflection
+   - Reflection: I spent a lot of time on recreational activities. Next week I will reduce gaming and increase study time by 60 minutes. [Correct: +1 Reflection, +1 Action Goal]
+   - Reflection: I will keep spending all my free time on games without any plan. [-1 Reflection]
+
+3. My Goal & Upload
+   - Goal: Spend an additional hour on homework, limit video games, and upload a picture of my checklist to Ulipsu. [Correct: +1 Reflection, +1 Action Goal]
+   - Goal: Stop keeping my Online Activity Journal. [-1 Reflection]
+
+Hint:
+Build your final Review, Reflection, and Goal card just like the project sample.
+
+--------------------------------------------------------------------------------
+PAGE 7: Step 6 of 6 — Make it yours (Scene ID: personalise)
+--------------------------------------------------------------------------------
+TTS Narration (assets/audio/Q6.mp3):
+Edit your Digital Footprint Dairy! reflection & goal summary and pick certificate colours.
+
+Instruction:
+Edit your Digital Footprint Dairy! reflection & goal summary and pick certificate colours.
+
+Default Summary Text:
+Digital Footprint Dairy! (<Chosen Template Name>) — Online Class: 180 mins | Homework: 45 mins | Recreational: 148 mins. Reflection: I spent a lot of time on recreation; next week I will reduce gaming and add 60 mins of study. Goal: Spend an extra hour on homework, limit games, and upload to Ulipsu.
+
+Certificate Colour Choices:
+- Ocean Blue
+- Mint Leaf
+- Warm Sand
+
+--------------------------------------------------------------------------------
+PAGE 8: Review and submit (Scene ID: review)
+--------------------------------------------------------------------------------
+TTS Narration (assets/audio/Q7.mp3):
+Review your completed Online Activity Journal and submit it to Ulipsu.
+
+Instruction:
+Review your completed Online Activity Journal and submit it to Ulipsu.
+
+Confirmation Prompt:
+Submit your project? You can’t change answers after this.
+
+--------------------------------------------------------------------------------
+PAGE 9: Certificate (Scene ID: submitted — 3 Sub-Pages)
+--------------------------------------------------------------------------------
+Sub-Page 1: Certificate of Achievement (score, rank points, badges)
+Sub-Page 2: Your choices and what they led to + Your results
+Sub-Page 3: Congratulations — You did it! + Findings + Outro:
+"Once completed, upload a picture of your Digital Footprint Dairy! checklist to the Ulipsu platform."

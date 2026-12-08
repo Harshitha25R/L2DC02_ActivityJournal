@@ -1,0 +1,265 @@
+================================================================================
+PACKAGE OVERVIEW
+================================================================================
+Package ID: L2DC02 (ActivityJournal)
+Project Title: Digital Footprint Dairy!
+Subject: DC | Level: 2 | Version: 1.0.0 | Max Points: 1000
+Learning Objectives (LO):
+- DC.FOOTPRINT.SETUP
+- DC.FOOTPRINT.LOG
+- DC.FOOTPRINT.REFLECT
+- DC.FOOTPRINT.GOALS
+Card Summary:
+- Who: Young Learner
+- Note: Online Activity Journal
+- What: Create an Online Activity Journal to track and reflect on your internet usage, record Date, Time, Activity, and Duration, and set goals for better time management.
+- Signature: Digital Footprint Dairy!
+
+================================================================================
+PAGE 1: Welcome — Project Introduction (Scene ID: start)
+================================================================================
+Header Label: Welcome
+TTS Narration (assets/audio/intro.mp3):
+Create an Online Activity Journal to track your internet usage, reflect on habits, set time-management goals.
+Eyebrow: L2DC02 · Online Activity Journal
+Title: Digital Footprint Dairy!
+Project Goal:
+Digital Footprint: Your Online Journey & It’s Traces — Create an Online Activity Journal to track your internet usage, reflect on habits, and set time-management goals.
+
+Key Facts:
+- About 10 minutes — build your weekly Online Activity Journal
+- Set up columns for Date, Time, Activity, and Duration (minutes)
+- Review your weekly totals, reflect on habits, and set a goal
+
+Action: Press Start to continue to template selection.
+
+================================================================================
+PAGE 2: Step 1 of 6 — Choose Your Journal (Scene ID: pick)
+================================================================================
+Header Label: Step 1 of 6: Choose Your Journal
+TTS Narration (assets/audio/Q1.mp3):
+Choose your weekly journal template to begin.
+Instruction:
+Choose your weekly journal template to begin.
+
+Journal Template Choices:
+1. School & Evening Mix Journal
+   - Description: Track online classes, research, homework, and evening videos across the week.
+   - Sections: 1. Setup | 2. Activity Log | 3. Review & Goal
+
+2. Study, Games & Videos Journal
+   - Description: Track daily classes alongside video games, YouTube, Netflix, and e-book reading.
+   - Sections: 1. Setup | 2. Activity Log | 3. Review & Goal
+
+3. Full-Week Digital Habits Journal
+   - Description: Track weekday study sessions, online chats with friends, and weekend screen time.
+   - Sections: 1. Setup | 2. Activity Log | 3. Review & Goal
+
+================================================================================
+PAGE 3: Task 1 of 4 — Step 1: Set Up Journal (Scene ID: r1 | Type: Sort)
+================================================================================
+TTS Narration (assets/audio/Q2.mp3):
+Set up your Online Activity Journal page layout and daily tracking habits.
+Instruction:
+Step 1: Set up your Online Activity Journal page layout and daily tracking habits.
+
+Categories (Bins):
+- Journal Setup
+- Daily Habit
+
+Cards to Sort:
+- Header: Label the top of your journal with Grade and Start Date of the Week -> [Journal Setup]
+- Columns: Create columns for Date, Time, Activity, and Duration (minutes) -> [Journal Setup]
+- Log Both Types: Record both school-related and recreational online sessions -> [Daily Habit]
+- Be Honest & Consistent: Log every session across the week before uploading to Ulipsu -> [Daily Habit]
+
+Hint:
+Page headers and columns organize your table; honest daily logging keeps your journal complete.
+
+Completion Message:
+Your Online Activity Journal layout and tracking habits are set up!
+
+================================================================================
+PAGE 4: Task 2 of 4 — Step 2: Log Daily Activities (Scene ID: r2 | Type: Table Fill)
+================================================================================
+TTS Narration (assets/audio/Q3.mp3):
+Build your Online Activity Journal table with Date, Time, Activity, and Duration (minutes).
+Instruction:
+Step 2: Build your Online Activity Journal table with Date, Time, Activity, and Duration (minutes).
+
+Table Columns:
+Date | Time | Activity | Duration (minutes)
+
+Table Rows (with blank cells filled):
+- Day 1 | Day 1 Date | [8:00 AM] | Online Class (Math) | [60]
+- Day 1 | Day 1 Date | 3:00 PM | [Playing Video Games] | 45
+- Day 2 | Day 2 Date | [11:00 AM] | Homework | 45
+- Day 3 | Day 3 Date | 4:00 PM | [Reading E-Books] | [40]
+
+Available Choice Chips:
+8:00 AM, 11:00 AM, Playing Video Games, Watching YouTube Videos, Reading E-Books, 60, 45, 40
+
+Hint:
+Tap each blank journal cell, then choose the matching Time, Activity, or Duration (minutes).
+
+Completion Message:
+Your journal table with Date, Time, Activity, and Duration (minutes) is complete!
+
+================================================================================
+PAGE 5: Task 3 of 4 — Step 3: Track & Review Week (Scene ID: r3 | Type: Simulation)
+================================================================================
+TTS Narration (assets/audio/Q4.mp3):
+Track your daily sessions across the week and review your online habits.
+Instruction:
+Step 3: Track your daily sessions across the week and review your online habits.
+
+Meters Panel ("Journal Progress"):
+- Journal Completeness (Start: 40 | Goal: 70 to 100)
+- Healthy Time Balance (Start: 45 | Goal: 70 to 100)
+
+Round 1 of 3 — Day 1: Logging School & Recreation
+Prompt:
+You finish Online Class (Math) (60 mins) and Research for Project (30 mins), then play video games.
+Options:
+- Record Date, Time, Activity, and Duration (45 mins) for your game in the journal
+  -> Feedback: Added to your journal: both school and recreational sessions are recorded.
+- Only write down schoolwork and leave out video games and YouTube
+  -> Feedback: Remember to include both school-related and recreational activities.
+- Take a short screen break after logging your 40-minute YouTube session
+  -> Feedback: Session logged and screen break taken!
+
+Round 2 of 3 — Day 2: Recording Honest Durations
+Prompt:
+You chat online with friends and read e-books in the evening.
+Options:
+- Log Online Chat with Friends (30 mins) and Reading E-Books (50 mins) accurately
+  -> Feedback: Honest durations recorded in your Day 2 journal table.
+- Skip Day 2 entries because you were busy
+  -> Feedback: Staying consistent across the week makes your reflection meaningful.
+- Estimate the minutes honestly and check your start and end times
+  -> Feedback: Great habit—honest estimates keep your journal reliable.
+
+Round 3 of 3 — End of the Week: Preparing Ulipsu Checklist
+Prompt:
+You have logged your sessions across the week and are ready to wrap up your project.
+Options:
+- Review your Online Class, Homework, and Recreational totals and set a goal
+  -> Feedback: Totals reviewed and ready for your Reflection & Goal!
+- Close your notebook without reviewing any entries
+  -> Feedback: Reviewing your entries helps you plan better time management.
+- Prepare a clear photo of your completed journal checklist to upload to Ulipsu
+  -> Feedback: Your Digital Footprint Dairy! is ready to upload to Ulipsu.
+
+End Summary Text:
+- Goal reached: Your weekly journal entries are complete and ready for your final reflection!
+- Goal not reached: Adjust your journal choices to complete your weekly log.
+
+Hint:
+Build a complete, honest journal log across the week and review your habits.
+
+Completion Message:
+You completed your weekly journal tracking and habit review!
+
+================================================================================
+PAGE 6: Task 4 of 4 — Step 4: Reflection & Goal (Scene ID: r4 | Type: Compose)
+================================================================================
+TTS Narration (assets/audio/Q5.mp3):
+Compose your weekly Review, Reflection, and Time-Management Goal.
+Instruction:
+Step 4: Compose your weekly Review, Reflection, and Time-Management Goal.
+
+Draft Card Title: Review and Reflection
+Meters:
+- Journal Reflection (Min: -3, Max: 3, Start: 0, Goal: 3 to 3)
+- Action Goal (Min: 0, Max: 3, Start: 0, Goal: 2 to 3)
+
+Sections & Tiles:
+1. Weekly Time Review
+   - Total Online Class Time: 180 mins | Total Homework Time: 45 mins | Total Recreational Time: 148 mins.
+   - I did not check my journal totals for the week.
+
+2. My Reflection
+   - Reflection: I spent a lot of time on recreational activities. Next week I will reduce gaming and increase study time by 60 minutes.
+   - Reflection: I will keep spending all my free time on games without any plan.
+
+3. My Goal & Upload
+   - Goal: Spend an additional hour on homework, limit video games, and upload a picture of my checklist to Ulipsu.
+   - Goal: Stop keeping my Online Activity Journal.
+
+Hint:
+Build your final Review, Reflection, and Goal card just like the project sample.
+
+Completion Message:
+Your Review, Reflection, and Goal are ready for your journal!
+
+================================================================================
+PAGE 7: Step 6 of 6 — Make it yours (Scene ID: personalise)
+================================================================================
+TTS Narration (assets/audio/Q6.mp3):
+Edit your Digital Footprint Dairy! reflection & goal summary and pick certificate colours.
+Instruction:
+Edit your Digital Footprint Dairy! reflection & goal summary and pick certificate colours.
+
+Findings Card Heading:
+Digital Footprint Dairy! — Review & Reflection
+
+Default Summary Text:
+Digital Footprint Dairy! (<Chosen Template Name>) — Online Class: 180 mins | Homework: 45 mins | Recreational: 148 mins. Reflection: I spent a lot of time on recreation; next week I will reduce gaming and add 60 mins of study. Goal: Spend an extra hour on homework, limit games, and upload to Ulipsu.
+
+Certificate Colours:
+- Ocean Blue
+- Mint Leaf
+- Warm Sand
+
+================================================================================
+PAGE 8: Review and submit (Scene ID: review)
+================================================================================
+TTS Narration (assets/audio/Q7.mp3):
+Review your completed Online Activity Journal and submit it to Ulipsu.
+Instruction:
+Review your completed Online Activity Journal and submit it to Ulipsu.
+
+Your Journey (4-Step Summary):
+1. Project Setup: <Chosen Template Name> — <Chosen Template Description>
+2. Activity Journal Log: Recorded Date, Time, Activity, and Duration (minutes) for school and recreational sessions.
+3. Review & Reflection: Online Class: 180 mins | Homework: 45 mins | Recreational: 148 mins — planned +60 mins study & reduced gaming.
+4. Goal & Ulipsu Upload: Spend an additional hour on homework, limit video games, and upload a picture of the checklist to Ulipsu.
+
+Your Work (Role Badge):
+Digital Footprint Dairy! Creator
+
+Confirmation Prompt (on Submit):
+Submit your project? You can’t change answers after this.
+
+================================================================================
+PAGE 9: Certificate (Scene ID: submitted — 3 Sub-Pages)
+================================================================================
+--- Sub-Page 1 of 3 ---
+Certificate of Achievement
+proudly presented to [Learner Name]
+for completing Digital Footprint Dairy! (L2DC02): <Chosen Template Name>, as Digital Footprint Dairy! Creator
+Badges: <Chosen Template Name> (chosen) | 4 tasks (done)
+Project score <points> / 1000. Rank Points <rank> / 100.
+
+--- Sub-Page 2 of 3 ---
+Panel 1 — Your choices and what they led to:
+1. Project Setup — <Chosen Template Name> — <Chosen Template Description>
+2. Activity Journal Log — Recorded Date, Time, Activity, and Duration (minutes) for school and recreational sessions.
+3. Review & Reflection — Online Class: 180 mins | Homework: 45 mins | Recreational: 148 mins — planned +60 mins study & reduced gaming.
+4. Goal & Ulipsu Upload — Spend an additional hour on homework, limit video games, and upload a picture of the checklist to Ulipsu.
+
+Panel 2 — Your results:
+- Step 1: Set Up Journal — Project step completed / In progress
+- Step 2: Log Daily Activities — Project step completed / In progress
+- Step 3: Track & Review Week — Project step completed / In progress
+- Step 4: Reflection & Goal — Project step completed / In progress
+- Right on the 1st try: <count> of 4
+- Score <points> / 1000 | Rank Points <rank> / 100
+
+--- Sub-Page 3 of 3 ---
+Congratulations — You did it!
+Findings: <User-edited or default Review & Reflection summary>
+Disclaimer: For educational purposes only. Data and scenarios are illustrative and may not reflect real people, products or results.
+Note: This project uses local interactive journal tools and sample activity data.
+Outcome: Digital Footprint Dairy! Creator
+Outro (Certificate PDF): Once completed, upload a picture of your Digital Footprint Dairy! checklist to the Ulipsu platform.
